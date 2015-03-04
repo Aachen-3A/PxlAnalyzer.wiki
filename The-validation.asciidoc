@@ -1,1 +1,31 @@
 == The validation
+The validation compares the performance and analysis results to previously stored results and gives a feedback how big the changes are. If the validation is accepted by the user is merges everything into the master branch and pushes it to the server.
+
+=== Run the validation
+To run the validation package you need to call the validator which is in the Validator/ folder like:
+[source, bash]
+----
+./validator.py
+----
+
+=== Useful options
+==== The run configuration file
+The option to choose which config file should be used to run the analysis is for example
+[source, bash]
+----
+--execonfig=$MUSIC_BASE/ConfigFiles/MC_miniAOD.cfg
+----
+
+==== The validation configuration file
+The file which defines which samples should be used for the validation and which histograms should be used for the comparison can be changed by
+[source, bash]
+----
+--cfgfile=config2.cfg
+----
+
+==== The no git option
+If you just want to run the validation workflow and not merge and push in the master branch use the nogit option
+[source, bash]
+----
+--nogit=True
+----
