@@ -1,1 +1,23 @@
 == Running
+
+=== Run the PxlAnalyzer
+To run the PxlAnalyzer you need to call music (due to historic reasons):
+[source, bash]
+----
+music cfg_file file.pxlio ...
+----
+The two necessary parameters are the config file which should be used for the run and the pxlio file(s) that should be analyzed.
+
+=== Useful options
+
+==== SpecialAna
+To run SpecialAna and have not to much overhead call the option
+[source, bash]
+----
+--SpecialAna
+----
+A example of a complete PxlAnalyzer call with SpecialAna would then look like:
+[source, bash]
+----
+music --SpecialAna /disk1/erdweg/TAPAS/PxlAnalyzer/specialAna/ConfigFiles/MC_miniAOD_13TeV.cfg /disk1/erdweg/Skimming/RPV_test_13TeV.pxlio
+----
