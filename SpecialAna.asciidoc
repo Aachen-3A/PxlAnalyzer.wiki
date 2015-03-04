@@ -1,1 +1,17 @@
 == SpecialAna
+There are two ways to include a SpecialAna into the PxlAnalyzer, you can either start from scratch or use an existing analysis. Both methods are explained in the following.
+
+=== Start from scratch
+Starting from scratch in this context means, starting from the validation code, you just call
+[source, bash]
+----
+make
+----
+This will create a SpecialAna/ folder and copy the validation SpecialAna into this folder. You can than modify this SpecialAna for your analysis. It would then also be usefull to track this new analysis in its own git repository to keep track of all changes and allow other to easily contribute to your analysis.
+
+=== Use an existing analysis
+To use an already existing analysis make sure there is no SpecialAna/ folder in your PxlAnalyzer, otherwise delete it. You then need to clone the analysis you want to use in your PxlAnalyzer. For the LFV RPV analysis you need to call for example
+[source, git]
+----
+git clone git@github.com:Aachen-3A/RPV-LFV-Analyzer.git specialAna
+----
