@@ -1,10 +1,13 @@
 Welcome to the PxlAnalyzer wiki!
-1 - Setup
 
-2 - The validation
+1 - https://github.com/Aachen-3A/PxlAnalyzer/wiki/Setup[Setup]
 
-3 - Include your SpecialAna
+2 - https://github.com/Aachen-3A/PxlAnalyzer/wiki/The-validation[The validation]
 
-4 - Include MUSiC
+3 - https://github.com/Aachen-3A/PxlAnalyzer/wiki/SpecialAna[Include your SpecialAna]
 
-5 - Run everything
+4 - https://github.com/Aachen-3A/PxlAnalyzer/wiki/MUSiC[Include MUSiC]
+
+5 - https://github.com/Aachen-3A/PxlAnalyzer/wiki/Running[Run everything]
+
+6 - https://github.com/Aachen-3A/PxlAnalyzer/wiki/Systematic-uncertainties[Systematic uncertainties]
