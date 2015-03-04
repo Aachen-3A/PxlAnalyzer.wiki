@@ -1,1 +1,23 @@
 == Setup
+=== General setup
+The easiest way to obtain and setup your PxlAnalyzer is by using the bootstrap script of https://github.com/Aachen-3A/TAPAS[TAPAS].
+This will clone the repository and set up the set_env.sh script.
+
+=== Enviroment
+To have all necessary enviroment variables to use the PxlAnalyzer verywhere you need to call
+[source, bash]
+----
+source set_env.sh
+----
+
+=== Compiling
+There are two ways to compile the PxlAnalyzer, you can either compile the validation framework by calling
+[source, bash]
+----
+make validation
+----
+Otherwise the SpecialAna from the specialAna/ folder is taken for the compilation, if this folder does not exist it is created by the makefile and the validation SpecialAna is copied in this new folder. The default compilation is therefore called by
+[source, bash]
+----
+make
+----
