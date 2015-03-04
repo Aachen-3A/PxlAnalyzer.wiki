@@ -1,0 +1,10 @@
+Welcome to the PxlAnalyzer wiki!
+1 - Setup
+
+2 - The validation
+
+3 - Include your SpecialAna
+
+4 - Include MUSiC
+
+5 - Run everything
