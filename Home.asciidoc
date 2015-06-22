@@ -6,8 +6,6 @@ Welcome to the PxlAnalyzer wiki!
 
 3 - https://github.com/Aachen-3A/PxlAnalyzer/wiki/SpecialAna[Implementing your Analysis]
 
-4 - https://github.com/Aachen-3A/PxlAnalyzer/wiki/MUSiC[Include MUSiC]
-
 5 - https://github.com/Aachen-3A/PxlAnalyzer/wiki/Running[Run everything]
 
 6 - https://github.com/Aachen-3A/PxlAnalyzer/wiki/Systematic-uncertainties[Systematic uncertainties]
