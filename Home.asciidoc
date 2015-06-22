@@ -4,7 +4,7 @@ Welcome to the PxlAnalyzer wiki!
 
 2 - https://github.com/Aachen-3A/PxlAnalyzer/wiki/The-validation[The validation]
 
-3 - https://github.com/Aachen-3A/PxlAnalyzer/wiki/SpecialAna[Include your SpecialAna]
+3 - https://github.com/Aachen-3A/PxlAnalyzer/wiki/SpecialAna[Implementing your Analysis]
 
 4 - https://github.com/Aachen-3A/PxlAnalyzer/wiki/MUSiC[Include MUSiC]
 
