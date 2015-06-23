@@ -4,7 +4,7 @@ Welcome to the PxlAnalyzer wiki!
 
 2 - https://github.com/Aachen-3A/PxlAnalyzer/wiki/The-validation[The validation]
 
-3 - https://github.com/Aachen-3A/PxlAnalyzer/wiki/SpecialAna[Implementing your Analysis]
+3 - https://github.com/Aachen-3A/PxlAnalyzer/wiki/Implementing-Your-Analysis[Implementing your Analysis]
 
 5 - https://github.com/Aachen-3A/PxlAnalyzer/wiki/Running[Run everything]
 
