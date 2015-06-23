@@ -6,6 +6,6 @@ Welcome to the PxlAnalyzer wiki!
 
 3 - https://github.com/Aachen-3A/PxlAnalyzer/wiki/Implementing-Your-Analysis[Implementing your Analysis]
 
-5 - https://github.com/Aachen-3A/PxlAnalyzer/wiki/Running[Run everything]
+4 - https://github.com/Aachen-3A/PxlAnalyzer/wiki/Running[Run everything]
 
-6 - https://github.com/Aachen-3A/PxlAnalyzer/wiki/Systematic-uncertainties[Systematic uncertainties]
+5 - https://github.com/Aachen-3A/PxlAnalyzer/wiki/Systematic-uncertainties[Systematic uncertainties]
