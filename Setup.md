@@ -9,8 +9,8 @@ To have all necessary environment variables to use the PxlAnalyzer you need to c
 
 
 ### Choosing your Analysis & Compiling
-The PxlAnalyzer first needs to know where your analysis is located, you can set its position using the environment variable `$PXLANA`:
+The PxlAnalyzer first needs to know where your analysis is located, you can set its position using the environment variable `$MYPXLANA`:
 
-`export PXLANA=MyAnalysis`
+`export MYPXLANA=MyAnalysis`
 The specified path needs to contain your implementation of the AnalysisComposer class (see: [Implementing your Analysis](https://github.com/Aachen-3A/PxlAnalyzer/wiki/Implementing-Your-Analysis)
-The Validator as used as the default if `PXLANA` is not set. 
+The Validator as used as the default if `MYPXLANA` is not set. 
