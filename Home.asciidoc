@@ -4,9 +4,9 @@ Welcome to the PxlAnalyzer wiki!
 
 2 - https://github.com/Aachen-3A/PxlAnalyzer/wiki/Basic-Analysis-Workflow[Basic Analysis Workflow]
 
-3 - https://github.com/Aachen-3A/PxlAnalyzer/wiki/The-validation[The Validation]
+3 - https://github.com/Aachen-3A/PxlAnalyzer/wiki/Implementing-Your-Analysis[Implementing your Analysis]
 
-4 - https://github.com/Aachen-3A/PxlAnalyzer/wiki/Implementing-Your-Analysis[Implementing your Analysis]
+4 - https://github.com/Aachen-3A/PxlAnalyzer/wiki/The-validation[The Validation]
 
 5 - https://github.com/Aachen-3A/PxlAnalyzer/wiki/Running[Run everything]
 
