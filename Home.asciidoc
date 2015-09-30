@@ -11,3 +11,5 @@ Welcome to the PxlAnalyzer wiki!
 5 - https://github.com/Aachen-3A/PxlAnalyzer/wiki/Running[Run everything]
 
 6 - https://github.com/Aachen-3A/PxlAnalyzer/wiki/Systematic-uncertainties[Systematic Uncertainties]
+
+7 - https://github.com/Aachen-3A/PxlAnalyzer/wiki/Backwards-compatibility[Backwards-compatibility]
