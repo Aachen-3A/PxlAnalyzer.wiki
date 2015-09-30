@@ -2,10 +2,12 @@ Welcome to the PxlAnalyzer wiki!
 
 1 - https://github.com/Aachen-3A/PxlAnalyzer/wiki/Setup[Setup]
 
-2 - https://github.com/Aachen-3A/PxlAnalyzer/wiki/The-validation[The validation]
+2 - https://github.com/Aachen-3A/PxlAnalyzer/wiki/Basic-Analysis-Workflow[Basic Analysis Workflow]
 
-3 - https://github.com/Aachen-3A/PxlAnalyzer/wiki/Implementing-Your-Analysis[Implementing your Analysis]
+3 - https://github.com/Aachen-3A/PxlAnalyzer/wiki/The-validation[The Validation]
 
-4 - https://github.com/Aachen-3A/PxlAnalyzer/wiki/Running[Run everything]
+4 - https://github.com/Aachen-3A/PxlAnalyzer/wiki/Implementing-Your-Analysis[Implementing your Analysis]
 
-5 - https://github.com/Aachen-3A/PxlAnalyzer/wiki/Systematic-uncertainties[Systematic uncertainties]
+5 - https://github.com/Aachen-3A/PxlAnalyzer/wiki/Running[Run everything]
+
+6 - https://github.com/Aachen-3A/PxlAnalyzer/wiki/Systematic-uncertainties[Systematic Uncertainties]
