@@ -11,6 +11,6 @@ Particles (e.g a muon) which match to the
 * kinematic selection (e.g. `Muon.Pt.min = 20`)
 * ID (e.g. `Muon.ID.Type = "TightID"`)
 * isolation (e.g. `Muon.Iso.Type = "PFIso"`)
-get the user record `IDpassed` set as true. 
 
+get the user record `IDpassed` set as true. 
 To get further information on the criteria for the IDs and so on, look into the config files. 
